@@ -1,14 +1,41 @@
 // src/components/ContactSection.tsx
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import emailjs from '@emailjs/browser';
+
+const EMAILJS_SERVICE_ID = 'service_srfycre';
+const EMAILJS_TEMPLATE_ID = 'template_rn28str';
+const EMAILJS_PUBLIC_KEY = 'Ac1GrMeOkNBXWmXxn';
 
 export const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSent(true);
+    setSending(true);
+    setError('');
+
+    try {
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        {
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+        },
+        EMAILJS_PUBLIC_KEY
+      );
+      setSent(true);
+    } catch (err) {
+      console.error('EmailJS error:', err);
+      setError('Something went wrong. Please try again or email me directly.');
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -78,7 +105,7 @@ export const ContactSection: React.FC = () => {
                   // ORIGIN
                 </span>
 
-
+                <a
                   href="mailto:saxenatarun272@gmail.com"
                   className="block text-sm text-[#E8DFD8] hover:text-[#D4AF37] transition-colors duration-300 tracking-wide"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
@@ -94,7 +121,7 @@ export const ContactSection: React.FC = () => {
                 </span>
 
                 <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-2">
-
+                  <a
                     href="https://www.linkedin.com/in/tarun-saxena-892935274/"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -102,7 +129,7 @@ export const ContactSection: React.FC = () => {
                   >
                     LinkedIn
                   </a>
-
+                  <a
                     href="https://github.com/tarunsaxena2"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -110,7 +137,7 @@ export const ContactSection: React.FC = () => {
                   >
                     GitHub
                   </a>
-
+                  <a
                     href="https://www.hackerrank.com/profile/saxenatarun272"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -118,7 +145,7 @@ export const ContactSection: React.FC = () => {
                   >
                     HackerRank
                   </a>
-
+                  <a
                     href="https://leetcode.com/u/Tarunsaxena27/"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -208,12 +235,19 @@ export const ContactSection: React.FC = () => {
                   />
                 </div>
 
+                {error && (
+                  <p className="text-[11px] text-[#E07A5F] font-mono tracking-wide">
+                    {error}
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="w-full py-3.5 border border-[#8C6D4F]/50 bg-[#14100D] hover:border-[#D4AF37] hover:bg-[#1A1510] text-[#E8DFD8] hover:text-[#F7E7C4] text-xs font-medium tracking-[0.25em] uppercase transition-all duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.5)]"
+                  disabled={sending}
+                  className="w-full py-3.5 border border-[#8C6D4F]/50 bg-[#14100D] hover:border-[#D4AF37] hover:bg-[#1A1510] text-[#E8DFD8] hover:text-[#F7E7C4] text-xs font-medium tracking-[0.25em] uppercase transition-all duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.5)] disabled:opacity-50 disabled:cursor-not-allowed"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
-                  EXECUTE DISPATCH ↗
+                  {sending ? 'SENDING...' : 'EXECUTE DISPATCH ↗'}
                 </button>
 
               </form>
