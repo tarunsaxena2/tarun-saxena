@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8C6D4F,100:D4AF37&height=220&section=header&text=Tarun%20Saxena&fontSize=64&fontColor=FFF5EB&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20Data%20Science%20%26%20ML&descAlignY=60&animation=fadeIn" width="100%" alt="Tarun Saxena" />
+<img src="docs/banner.svg" width="100%" alt="Tarun Saxena" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=I+build+digital+experiences;Full-stack+%2B+Machine+Learning;Code+is+my+craft.+Impact+is+my+goal." alt="Typing intro" />
 
@@ -29,7 +29,7 @@ First impression: headline, portrait and two action buttons for projects and res
 
 A short introduction with key numbers and a portrait that tilts with the mouse.
 
-<img src="docs/screenshots/about.jpg" width="100%" alt="💻 About section" />
+<img src="docs/screenshots/about.jpg" width="100%" alt="About section" />
 
 ### 🗂️ Projects
 
@@ -129,6 +129,6 @@ src/
 
 ### ⭐ Like it? Give the repo a star!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,50:8C6D4F,100:000000&height=120&section=footer" width="100%" alt="" />
+
 
 </div>
