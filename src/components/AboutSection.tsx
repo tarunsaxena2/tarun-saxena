@@ -133,7 +133,7 @@ export const AboutSection: React.FC = () => {
               className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-6 pb-2 border-t border-[#8C6D4F]/25"
             >
               <div className="flex flex-col">
-                <span className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>6</span>
+                <span className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>12</span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">Projects Built</span>
               </div>
 

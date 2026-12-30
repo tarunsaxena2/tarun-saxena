@@ -32,7 +32,7 @@ const bentoCategories = [
     badge: 'APPLIED ML',
     items: ['Pandas', 'NumPy', 'Matplotlib', 'scikit-learn', 'Jupyter Notebook', 'Google Colab'],
     description: 'Built and evaluated ML models end-to-end — from a decision-tree crop recommendation system to a reinforcement-learning (DQN) pricing agent — covering data collection, EDA, feature engineering, and evaluation.',
-    stat: '6 PROJECTS BUILT',
+    stat: '12 PROJECTS BUILT',
     colSpan: 'lg:col-span-7',
   },
 ];

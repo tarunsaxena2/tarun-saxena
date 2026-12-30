@@ -15,58 +15,58 @@ interface Project {
 const projects: Project[] = [
   {
     number: '01',
-    title: 'Chatbot',
-    category: 'AI / GENERATIVE AI',
+    title: 'PQC Migration Advisor',
+    category: 'POST-QUANTUM SECURITY / CODE ANALYSIS',
     description:
-      'An AI chatbot built with the OpenAI API to generate real-time, human-like responses, offering an interactive and responsive conversational experience.',
-    githubUrl: 'https://github.com/tarunsaxena2/Chatbot',
-    tech: ['Python', 'OpenAI API', 'Generative AI'],
+      'Scans Python, Java and JavaScript code for cryptography that quantum computers could break, ranks the findings by risk and suggests post-quantum replacements with reviewable patches.',
+    githubUrl: 'https://github.com/tarunsaxena2/PQC',
+    tech: ['Python', 'Streamlit', 'AST Analysis', 'Docker'],
     metrics: [
-      { label: 'ENGINE', value: 'OpenAI API' },
-      { label: 'TYPE', value: 'Conversational AI' },
-      { label: 'OUTPUT', value: 'Real-time Responses' },
+      { label: 'SCANS', value: 'Python / Java / JS' },
+      { label: 'OUTPUT', value: 'Risk Score + Patches' },
+      { label: 'TYPE', value: 'Final-Year Project' },
     ],
   },
   {
     number: '02',
-    title: 'AMC System — NRC Agra',
-    category: 'FULL-STACK / OPS PLATFORM',
+    title: 'ColdTrust',
+    category: 'IOT / AI COLD-STORAGE MONITORING',
     description:
-      'A web application to streamline maintenance complaint management for North Central Railway, with automated complaint tracking, technician assignment, and efficient issue resolution.',
-    githubUrl: 'https://github.com/tarunsaxena2/Railway-AMC',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'PostgreSQL', 'Git', 'GitHub'],
+      'A working prototype that monitors cold-storage chambers, learns their normal behaviour and raises early Hindi alerts, with tamper-evident storage certificates. Runs on simulated sensor data, with an ESP32 node for real hardware.',
+    githubUrl: 'https://github.com/tarunsaxena2/coldTrust',
+    tech: ['Python', 'FastAPI', 'scikit-learn', 'SQLite', 'ESP32', 'Docker'],
     metrics: [
-      { label: 'DOMAIN', value: 'Railway Maintenance' },
-      { label: 'WORKFLOW', value: 'Registration → Resolution' },
-      { label: 'DATABASE', value: 'PostgreSQL' },
+      { label: 'MODEL', value: 'Isolation Forest' },
+      { label: 'ALERTS', value: 'Watch → Warning → Critical' },
+      { label: 'INTEGRITY', value: 'SHA-256 Hash Chain' },
     ],
   },
   {
     number: '03',
-    title: 'Railway IT Asset Management System',
-    category: 'FULL-STACK / ASSET TRACKING',
+    title: 'PQC Audio Steganography',
+    category: 'CRYPTOGRAPHY / STEGANOGRAPHY',
     description:
-      'A web-based system to manage, distribute, track, and verify IT assets used within railway departments — a centralized platform for asset records, assignment, QR-code generation, scanning, and digital certificates.',
-    githubUrl: 'https://github.com/tarunsaxena2/Railway-IT-Assest-system',
-    tech: ['Next.js', 'React.js', 'JavaScript', 'CSS', 'Lucide React Icons', 'MySQL', 'MySQL2'],
+      'Hides an encrypted file inside a WAV recording, using ML-KEM for post-quantum key exchange and authenticated encryption, with a measurement dashboard.',
+    githubUrl: 'https://github.com/tarunsaxena2/PQC-Final',
+    tech: ['Python', 'ML-KEM', 'HKDF', 'DCT / QIM', 'Streamlit'],
     metrics: [
-      { label: 'FEATURE', value: 'QR Code Tracking' },
-      { label: 'OUTPUT', value: 'Digital Certificates' },
-      { label: 'DATABASE', value: 'MySQL' },
+      { label: 'KEY EXCHANGE', value: 'ML-KEM (FIPS 203)' },
+      { label: 'CARRIER', value: '16-bit Mono WAV' },
+      { label: 'HIDING', value: 'Keyed DCT QIM' },
     ],
   },
   {
     number: '04',
-    title: 'Contextual Predictive Maintenance',
-    category: 'IOT / MACHINE LEARNING',
+    title: 'Smart Cab Booking',
+    category: 'FULL-STACK / REAL-TIME',
     description:
-      'A machine learning-based predictive maintenance system for manufacturing and automotive use, integrating IoT sensor data and contextual information to predict equipment failures with improved accuracy and reliability.',
-    githubUrl: 'https://github.com/tarunsaxena2/predictive-maintance-iot',
-    tech: ['Python', 'Flask', 'TensorFlow Lite', 'MQTT', 'ESP32', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript', 'Pandas', 'NumPy'],
+      'A college project covering the full ride lifecycle for customers, drivers and admins: server-side fares, live tracking, OTP-verified ride start, SOS and test-mode payments.',
+    githubUrl: 'https://github.com/tarunsaxena2/smart-cab-booking',
+    tech: ['React', 'Node.js', 'Express.js', 'PostgreSQL', 'Socket.IO', 'Razorpay'],
     metrics: [
-      { label: 'MODEL', value: 'TensorFlow Lite' },
-      { label: 'PROTOCOL', value: 'MQTT / ESP32' },
-      { label: 'GOAL', value: 'Failure Prediction' },
+      { label: 'REAL-TIME', value: 'Socket.IO' },
+      { label: 'SAFETY', value: 'OTP + SOS' },
+      { label: 'PAYMENTS', value: 'Razorpay Test Mode' },
     ],
   },
   {
@@ -85,6 +85,62 @@ const projects: Project[] = [
   },
   {
     number: '06',
+    title: 'Railway IT Asset Management System',
+    category: 'FULL-STACK / ASSET TRACKING',
+    description:
+      'A web-based system to manage, distribute, track, and verify IT assets used within railway departments — a centralized platform for asset records, assignment, QR-code generation, scanning, and digital certificates.',
+    githubUrl: 'https://github.com/tarunsaxena2/Railway-IT-Assest-system',
+    tech: ['Next.js', 'React.js', 'JavaScript', 'CSS', 'Lucide React Icons', 'MySQL', 'MySQL2'],
+    metrics: [
+      { label: 'FEATURE', value: 'QR Code Tracking' },
+      { label: 'OUTPUT', value: 'Digital Certificates' },
+      { label: 'DATABASE', value: 'MySQL' },
+    ],
+  },
+  {
+    number: '07',
+    title: 'Contextual Predictive Maintenance',
+    category: 'IOT / MACHINE LEARNING',
+    description:
+      'A machine learning-based predictive maintenance system for manufacturing and automotive use, integrating IoT sensor data and contextual information to predict equipment failures with improved accuracy and reliability.',
+    githubUrl: 'https://github.com/tarunsaxena2/predictive-maintance-iot',
+    tech: ['Python', 'Flask', 'TensorFlow Lite', 'MQTT', 'ESP32', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript', 'Pandas', 'NumPy'],
+    metrics: [
+      { label: 'MODEL', value: 'TensorFlow Lite' },
+      { label: 'PROTOCOL', value: 'MQTT / ESP32' },
+      { label: 'GOAL', value: 'Failure Prediction' },
+    ],
+  },
+  {
+    number: '08',
+    title: 'AMC System — NRC Agra',
+    category: 'FULL-STACK / OPS PLATFORM',
+    description:
+      'A web application to streamline maintenance complaint management for North Central Railway, with automated complaint tracking, technician assignment, and efficient issue resolution.',
+    githubUrl: 'https://github.com/tarunsaxena2/Railway-AMC',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'PostgreSQL', 'Git', 'GitHub'],
+    metrics: [
+      { label: 'DOMAIN', value: 'Railway Maintenance' },
+      { label: 'WORKFLOW', value: 'Registration → Resolution' },
+      { label: 'DATABASE', value: 'PostgreSQL' },
+    ],
+  },
+  {
+    number: '09',
+    title: 'Secure Video Steganography',
+    category: 'CRYPTOGRAPHY / RESEARCH',
+    description:
+      'A reimplementation of a RAAICON 2025 paper that encrypts a message with RSA and hides it in selected video frames using randomized XOR-LSB embedding.',
+    githubUrl: 'https://github.com/tarunsaxena2/Secure-Video-Steganography',
+    tech: ['Python', 'Streamlit', 'RSA', 'SHA-256', 'FFV1'],
+    metrics: [
+      { label: 'CIPHER', value: 'RSA' },
+      { label: 'METHOD', value: 'XOR-LSB' },
+      { label: 'CHECK', value: 'CRC32 Integrity' },
+    ],
+  },
+  {
+    number: '10',
     title: 'Smart Crop Recommendation System',
     category: 'MACHINE LEARNING',
     description:
@@ -95,6 +151,34 @@ const projects: Project[] = [
       { label: 'MODEL', value: 'Decision Tree' },
       { label: 'INPUT', value: 'Soil & Climate Data' },
       { label: 'USERS', value: 'Farmers & Agronomists' },
+    ],
+  },
+  {
+    number: '11',
+    title: 'Chatbot',
+    category: 'AI / GENERATIVE AI',
+    description:
+      'An AI chatbot built with the OpenAI API to generate real-time, human-like responses, offering an interactive and responsive conversational experience.',
+    githubUrl: 'https://github.com/tarunsaxena2/Chatbot',
+    tech: ['Python', 'OpenAI API', 'Generative AI'],
+    metrics: [
+      { label: 'ENGINE', value: 'OpenAI API' },
+      { label: 'TYPE', value: 'Conversational AI' },
+      { label: 'OUTPUT', value: 'Real-time Responses' },
+    ],
+  },
+  {
+    number: '12',
+    title: 'Image Steganography',
+    category: 'CRYPTOGRAPHY / RESEARCH',
+    description:
+      'Implements the techniques from an ISCON 2023 paper to hide text in images, comparing LSB and RSA-based methods using MSE and PSNR.',
+    githubUrl: 'https://github.com/tarunsaxena2/Final-Year-project-part1',
+    tech: ['Python', 'Pillow', 'NumPy', 'RSA', 'Streamlit'],
+    metrics: [
+      { label: 'METHODS', value: 'LSB / RSA + LSB' },
+      { label: 'METRICS', value: 'MSE / PSNR' },
+      { label: 'INPUT', value: 'Text + Image' },
     ],
   },
 ];
